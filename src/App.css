@@ -1,4 +1,4 @@
-.App {
+/*.App {
   text-align: center;
 }
 
@@ -35,8 +35,8 @@
   to {
     transform: rotate(360deg);
   }
-}
-/* .webcamArea {
+}*/
+ .webcamArea {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -50,4 +50,4 @@
 }
 .controlDiv button {
   flex: 1;
-} */
+} 

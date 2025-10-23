@@ -1,1 +1,8 @@
-A React app that can detect hand movements and predict the states of fingers.
+#Introduction
+A vite app that can detect handposes and draw using an HTML canvas
+#Usage
+After cloning the repository:
+```
+npm i
+npm run dev
+```
